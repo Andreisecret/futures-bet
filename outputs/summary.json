@@ -1,0 +1,29 @@
+{
+  "symbol": "BET26DEC",
+  "sessions": 10,
+  "traded_sessions": 5,
+  "min_contracts": 17,
+  "min_trades": 13,
+  "max_trades": 14,
+  "launch": {
+    "first_vs_reference_bp": -210.6199940670428,
+    "early_volume": 6,
+    "late_volume": 5,
+    "late_sum_points": 165810,
+    "intermediate_sum_points": 132010,
+    "intermediate_ceiling": 33160,
+    "compatible_ordered_price_vectors": 884,
+    "discount_contracts": 10,
+    "premium_contracts": 1,
+    "discount_trades": 8,
+    "premium_trades": 1,
+    "full_vwap": 33079.09090909091,
+    "vwap_ex_last": 33007.0,
+    "min_basis_jump_points": 351.76
+  },
+  "reconstructed_index": 34226.479999842115,
+  "final_last_vs_previous_trade_bp": 0.0,
+  "final_last_vs_reference_bp": -215.82733812949618,
+  "synchronized_observations": 0,
+  "lead_lag": "insufficient_data"
+}

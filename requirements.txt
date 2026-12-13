@@ -1,0 +1,2 @@
+# Optional. Calculations and tests use the Python standard library.
+matplotlib>=3.7,<4

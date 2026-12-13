@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.aux
+*.out
+*.log
+*.synctex.gz
+captures/
+replay/
+*.tmp
+.env

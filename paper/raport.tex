@@ -1,0 +1,127 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=20mm]{geometry}
+\usepackage{fontspec,amsmath,graphicx,booktabs,xcolor,hyperref}
+\setmainfont{TeX Gyre Termes}
+\hypersetup{colorlinks=true,urlcolor=teal,pdftitle={Cum se formează prețul pe o piață futures abia lansată?}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\arraystretch}{1.12}
+\begin{document}
+\section*{Cum se formează prețul pe o piață futures abia lansată?}
+
+La debutul BET26DEC, pe 26 noiembrie 2026, \textbf{10 dintre cele 11 contracte s-au tranzacționat sub minimul zilei pe BET}. Ultimul s-a vândut la 33\,800 de puncte, peste maximul indicelui. Comparată cu închiderea BET, ultima tranzacție arată o primă de 1,32\%.
+
+\begin{center}
+\includegraphics[width=\linewidth]{../outputs/launch.png}
+\end{center}
+
+Intervalele arată prețurile posibile, în puncte, pentru fiecare grup de contracte. Zona verde cuprinde toate valorile BET publicate în acea zi. Pentru grupul din mijloc cunoaștem o limită superioară, nu fiecare preț.
+
+\subsection*{Cum se poate demonstra din două observații}
+
+Până la ora 10:22 se încheiaseră patru tranzacții cu șase contracte, între 33\,000 și 33\,060 de puncte. Valoarea lor era de 19\,806 lei. La finalul ședinței, nouă tranzacții însumau 11 contracte și 36\,387 lei. Fiecare dintre ultimele cinci tranzacții a avut deci câte un contract.
+
+Un punct valorează 0,10 lei. Scădem valoarea primelor șase contracte și prețul ultimului. Pentru cele patru contracte intermediare rămâne suma
+\[
+  \frac{36\,387-19\,806}{0{,}10}-33\,800=132\,010 \text{ puncte}.
+\]
+Niciun contract nu s-a tranzacționat sub 32\,950. Chiar dacă trei s-ar fi vândut la acest minim, al patrulea ar fi atins cel mult
+\[
+  132\,010-3\cdot32\,950=\mathbf{33\,160}<33\,349{,}27.
+\]
+Fiecare preț intermediar are forma \(32\,950+10x_i\). Cele patru numere întregi nenegative însumează 21 și cel puțin unul este zero, fiindcă minimul zilei apare în acest grup. Rezultă \(\binom{24}{3}-\binom{20}{3}=884\) secvențe posibile.
+
+În oricare dintre ele, la ultima tranzacție futures urcă cu cel puțin 640 de puncte. Între minimul și maximul BET sunt doar 288,24 puncte. Diferența futures minus BET a crescut deci cu cel puțin 351,76 puncte dacă indicele la cele două momente se afla în intervalul publicat.
+
+\textbf{Media ponderată cu volumul} a fost 33\,079,09 puncte. Fără ultimul contract ar fi fost 33\,007. Ultimul preț era cu 720,91 puncte peste media zilei.
+
+Surse pentru 26 noiembrie. \href{https://www.businessmagazin.ro/actualitate/breaking-news-ziua-bursa-romaneasca-primit-instrument-dupa-ani-amanari-piata-derivate-repornit-astazi-investitorii-pot-castiga-acum-scaderea-pietei-primele-contracte-futures-bet-au-trecut-estinvest-23290036}{Business Magazin, la 10:22}, \href{https://financialintelligence.ro/prima-zi-de-tranzactionare-a-contractelor-futures-pe-indicele-bet-la-bvb-11-contracte-in-9-tranzactii/}{Financial Intelligence, la închidere}, \href{https://au.investing.com/indices/bet-historical-data}{intervalul BET} și \href{https://www.bvb.ro/infocont/infocont26/RO_Precizari_incepere_tranzactionare_BET26DEC_25112026.pdf}{parametrii BVB}.
+
+\clearpage
+\section*{Ce aflăm din primele zece ședințe}
+
+Între 26 noiembrie și 11 decembrie s-au tranzacționat cel puțin 17 contracte în cinci ședințe. Pe 11 decembrie la 10:17, fișa BVB încă afișa drept ultimă tranzacție pe cea din 3 decembrie, ora 16:47:08. De aici rezultă cinci ședințe consecutive fără tranzacții pe serie, pe 4, 7, 8, 9 și 10 decembrie.
+
+\subsection*{Când putem determina semnul diferenței}
+
+Fie \(F\) ultimul preț efectiv tranzacționat în ședință și \(S\) nivelul indicelui în acel moment. Când avem doar minimul \(L\) și maximul \(H\) al BET, putem încadra diferența relativă în puncte de bază (pb) fără să alegem o oră pentru \(S\).
+\[
+ 10^4(F/H-1)\ \leq\ 10^4(F/S-1)\ \leq\ 10^4(F/L-1).
+\]
+
+\begin{center}
+\includegraphics[width=\linewidth]{../outputs/basis.png}
+\end{center}
+
+Punctul marchează comparația cu BET la închidere. Segmentele redau limitele de mai sus, rotunjite la un pb. La 27 noiembrie și 2 decembrie intervalul trece prin zero. La 3 și 11 decembrie, chiar și limita superioară indică un discount. Pentru 11 decembrie, intervalul este între −150,84 și −37,02 pb.
+
+\subsection*{Ce ofertă vedea un vânzător}
+
+Pe 27 noiembrie la 16:30 s-a tranzacționat un contract la 33\,900. La închidere, BET era la 33\,708,19. Prima aparentă de 56,9 pb dispare dacă folosim cel mai bun ordin de cumpărare afișat la 18:00. Acesta era de 32\,850 pentru patru contracte, cu 254,6 pb sub indice. Ora și cotațiile provin din nota inițială a proiectului.
+
+Pe 11 decembrie, distanța dintre bid și ask a crescut de la 300 de puncte la 10:17 la 1\,500 la închidere. Bid-ul a rămas la 34\,000 în ambele observații, iar ask-ul a urcat de la 34\,300 la 35\,500. Cele două fotografii nu arată cât a durat schimbarea.
+
+Surse. \href{https://bvb.ro/info/Rapoarte/Lunare/NOIEMBRIE2026.pdf}{BVB, raportul lunii noiembrie, p. 34}, \href{https://financialmarket.ro/piata-de-capital/market-news/rezumatul-saptamanii-30-noiembrie-4-decembrie-2026/}{Financial Market, 2 decembrie}, \href{https://www.investitional.ro/component/content/article/inv-import-2374a8ee0e99882ee2f33c42af17b680?Itemid=101\&catid=50}{Investițional, 3 decembrie}, \href{https://bvb.ro/FinancialInstruments/Details/FinancialInstrumentsDetails.aspx?s=BET26DEC}{fișa BVB} și \href{https://au.investing.com/indices/bet-historical-data}{istoricul BET}. Paginile zilnice se actualizează. Valorile folosite sunt păstrate în fișierele CSV.
+
+\clearpage
+\section*{Cât costa replicarea unui contract}
+
+Pe 11 decembrie, la 18:00, cele 20 de acțiuni din BET aveau împreună o valoare de \textbf{3\,413,85 lei la bid și 3\,429,89 lei la ask} pentru expunerea unui contract. La închidere, coșul valora 3\,422,648 lei. Împărțind la multiplicatorul de 0,10 lei pe punct, regăsim nivelul publicat al BET, 34\,226,48 puncte.
+
+\begin{center}
+\includegraphics[width=\linewidth]{../outputs/BET26DEC.png}
+\end{center}
+
+În puncte, intervalul futures îl cuprinde pe cel al coșului în fiecare scenariu. Pentru a vinde futures și a cumpăra acțiunile trebuia comparat bid-ul de 34\,000 cu 34\,298,95. Diferența era de \textbf{−29,89 lei pe contract} chiar înainte de finanțare. În sens invers, 34\,138,52 minus ask-ul de 35\,500 înseamnă −136,15 lei după aplicarea multiplicatorului.
+
+\subsection*{Câte acțiuni erau afișate la aceste prețuri}
+
+Pentru fiecare acțiune, cantitatea necesară este \(q_i=0{,}1N_i FF_i FR_i FC_i/D\). Am folosit numărul de acțiuni din indice, factorii de free float, reprezentare și corecție și divizorul \(D=4\,215\,412{,}9995\) din componența în vigoare.
+
+\begin{center}
+\begin{tabular}{llrrr}
+\toprule
+Acțiune & Operațiune & Necesare & Afișate & Fracție acoperită \\
+\midrule
+TRP & Cumpărare la ask & 35,6015 & 11 & 30,90\% \\
+M & Vânzare la bid & 8,8256 & 1 & 11,33\% \\
+ONE & Vânzare la bid & 1,0485 & 1 & 95,37\% \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Chiar dacă am putea cumpăra fracțiuni de acțiuni, cantitățile de la cel mai bun preț ar acoperi cel mult 0,309 coșuri la cumpărare sau 0,113 la vânzare. Pentru mai mult ar trebui să cunoaștem prețurile și volumele de la nivelurile următoare.
+
+Cu acțiuni întregi, rotunjirea la cel mai apropiat număr lasă o diferență netă de −14,14 lei. Suma abaterilor absolute pe emitenți este însă 173,94 lei, adică 5,08\% din expunere, chiar fără limita de volum. Aceasta măsoară expunerea nereplicată. Pierderea depinde de mișcarea ulterioară a fiecărei acțiuni.
+
+\textbf{Limita observației.} Tranzacționarea continuă a acțiunilor se încheiase la 17:45. Orele afișate la 18:00 pentru acțiuni și 18:00:02 pentru futures nu indică vechimea ordinelor individuale. \href{https://m.bvb.ro/FinancialInstruments/Indices/IndicesProfiles?r=1}{Componența BET}, \href{https://www.bvb.ro/FinancialInstruments/Details/FinancialInstrumentsDetails.aspx?s=BET26DEC}{BET26DEC} și \href{https://www.bvb.ro/TradingAndStatistics/TradingSessionSchedule}{orarul BVB}.
+
+\clearpage
+\section*{Cum se stabilește decontarea zilnică}
+
+BVB a anunțat pentru prima ședință o referință teoretică de 33\,710 puncte. Primele ordine compatibile s-au întâlnit la 33\,000, cu 2,11\% mai jos. În zilele următoare, referința a fost prețul de decontare stabilit pentru ședința precedentă.
+
+În lipsa unui preț de licitație la închidere, metodologia CCP.RO folosește în mod obișnuit media tranzacțiilor din ultimele două ore de tranzacționare continuă, ponderată cu volumul. Dacă lipsesc tranzacțiile eligibile, urmează mijlocul dintre bid și ask la momentul de închidere stabilit aleatoriu. Dacă nu se poate calcula, se folosește prețul teoretic. CCP.RO poate adapta fereastra la lichiditatea pieței.
+
+Pe 11 decembrie, o singură tranzacție cu două contracte la 16:50:15 a dat un preț de 34\,000. Decontarea a fost tot 34\,000, cu 750 de puncte sub mijlocul cotațiilor de la închidere. De aici variația afișată de −2,16\% față de referința de 34\,750, deși tranzacția precedentă, din 3 decembrie, avusese același preț de 34\,000. La scadența din 18 decembrie se folosește, în condiții obișnuite, închiderea BET.
+
+\subsection*{Limitele de preț și ipotezele de cost}
+
+Notăm cu \(A\) și \(B\) valoarea coșului la ask și la bid în lei, cu \(m=0{,}1\) multiplicatorul și cu \(t\) timpul rămas în ani ACT/365. La dobânda \(r\), valoarea la scadență a dividendelor cunoscute este \(V(r)=\sum_j q_j d_j e^{r u_j}\), unde \(u_j\) este timpul de la plată la scadență. Folosim doar date ex ulterioare observației și cel mult egale cu scadența.
+\[
+ U=\frac{A e^{r_f t}-V(r_f)+c_A}{m},\qquad
+ L=\frac{B e^{r_r t}-V(r_r)-c_B-C}{m}.
+\]
+Semnalele sunt \(F_{\mathrm{bid}}>U\) sau \(F_{\mathrm{ask}}<L\). Costurile \(c_A,c_B\) acoperă intrarea și ieșirea. \(C\) este costul simplu al împrumutului pe fiecare acțiune. Fără rate de împrumut, limita inferioară rămâne necunoscută.
+
+La 11 decembrie am folosit șapte zile, un coș fix și dividende zero ca ipoteză. Scenariul cu fricțiuni presupune finanțare la 8\%, reinvestire la 4\%, împrumut la 3\%, 20 pb pe acțiuni și 4 lei pe futures. Sunt ipoteze de sensibilitate. Costul marjei zilnice și prețul ieșirii din coș pot modifica rezultatul.
+
+\subsection*{Ce se poate testa după alte ședințe}
+
+Din cinci fotografii futures, patru au un nivel BET asociat și una are toate componentele. Niciuna nu conține orele ordinelor de pe ambele piețe în tranzacționare continuă. \textbf{Frecvența abaterilor executabile rămâne necunoscută.}
+
+Pentru date intraday, testul compară în ambele sensuri prognoze la un minut, cu și fără ultima variație a celeilalte piețe. Controlează variația proprie și vechimea cotațiilor, antrenează modelul numai pe ședințe anterioare și separă scadențele.
+
+\href{https://www.ccpro.ro/wp-content/uploads/CCP.RO_Metodologie-calcul-preturi-de-decontare_RO_ext.pdf}{Metodologia CCP.RO, p. 3}, \href{https://m.bvb.ro/juridic/files/futures/ro/KID_BET_Index_Futures_long_RO\%2025112026.pdf}{documentul BVB pentru cumpărători}, \href{https://bvb.ro/TradingAndStatistics/Trading/CurrentTradingDay?i=5\&t=0}{rulajul REGF} și \href{https://www.bvb.ro/Services/DataVending/ForProfessionals}{serviciile de date BVB}.
+\end{document}

@@ -1,0 +1,8 @@
+{
+  "session": "2026-11-26", "symbol": "BET26DEC",
+  "first": 33000, "low": 32950, "high": 33800,
+  "through_1022": {"trades": 4, "volume": 6, "value_ron": 19806, "low": 33000, "high": 33060},
+  "november": {"trades": 10, "volume": 12, "value_ron": 39777},
+  "composition_date": "2026-12-11", "divisor": "4215412.9995",
+  "capitalization": "144278748718.46"
+}
